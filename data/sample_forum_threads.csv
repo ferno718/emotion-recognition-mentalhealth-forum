@@ -1,0 +1,152 @@
+thread_id,message_order,author_role,text,emotion
+thread_001,1,seeker,I feel so alone even when I'm surrounded by people.,sadness
+thread_001,2,peer,"I cried again last night, I just feel so empty lately.",sadness
+thread_001,3,seeker,"Sending hugs, I hope tonight is a little easier for you.",love_support
+thread_001,4,seeker,"What if I mess this up like last time, I can't stop worrying.",fear_anxiety
+thread_001,5,peer,"We're all here for you, please keep talking to us.",love_support
+thread_001,6,peer,"Maybe it won't always feel this heavy, I want to believe that.",hope
+thread_001,7,seeker,"Appreciate you all more than you know, this space keeps me going.",gratitude
+thread_002,1,seeker,I'm surprised how much just writing this down helped me process it.,surprise
+thread_002,2,peer,The panic hits out of nowhere and I don't know how to make it stop.,fear_anxiety
+thread_002,3,peer,I know it's hard right now but I believe in you.,love_support
+thread_002,4,peer,I'm starting to believe I can actually get through this.,hope
+thread_002,5,peer,Went for a walk in the sun and it honestly lifted my whole mood.,joy
+thread_002,6,peer,"Thank you all so much for listening, this community means a lot to me.",gratitude
+thread_003,1,seeker,"I keep overthinking every message I send, scared I'll say the wrong thing.",fear_anxiety
+thread_003,2,peer,I'm so nervous about going back to work after being off for so long.,fear_anxiety
+thread_003,3,seeker,"You've supported so many of us here, let us support you now.",love_support
+thread_003,4,seeker,Slowly but surely I feel like I'm getting my life back.,hope
+thread_003,5,peer,"Maybe it won't always feel this heavy, I want to believe that.",hope
+thread_003,6,peer,"I got through the whole week without a panic attack, small win but I'm thrilled!",joy
+thread_004,1,seeker,"I've been feeling really down since the breakup, nothing feels worth doing.",sadness
+thread_004,2,peer,It's infuriating watching the same excuses over and over.,anger
+thread_004,3,peer,"Some days I can't even get out of bed, everything feels heavy.",sadness
+thread_004,4,seeker,"We're all here for you, please keep talking to us.",love_support
+thread_004,5,peer,Slowly but surely I feel like I'm getting my life back.,hope
+thread_004,6,peer,I think things might finally be turning around for me.,hope
+thread_005,1,seeker,"I'm confused about what the doctor meant, can anyone help explain?",surprise
+thread_005,2,peer,Just the thought of the exam makes my hands shake.,fear_anxiety
+thread_005,3,seeker,"You've supported so many of us here, let us support you now.",love_support
+thread_005,4,seeker,I have a good feeling about starting the new treatment plan.,hope
+thread_005,5,peer,"I'm relieved the results came back clear, I can finally breathe.",joy
+thread_005,6,peer,"Thanks for the advice yesterday, it actually helped me get through today.",gratitude
+thread_006,1,seeker,Honestly I just feel numb and tired all the time now.,sadness
+thread_006,2,peer,I feel so wronged by how that conversation went.,anger
+thread_006,3,peer,I keep replaying the loss in my head and it just hurts.,sadness
+thread_006,4,peer,"Sending hugs, I hope tonight is a little easier for you.",love_support
+thread_006,5,peer,I have a good feeling about starting the new treatment plan.,hope
+thread_006,6,peer,Slowly but surely I feel like I'm getting my life back.,hope
+thread_007,1,seeker,Honestly I just feel numb and tired all the time now.,sadness
+thread_007,2,peer,I feel so alone even when I'm surrounded by people.,sadness
+thread_007,3,peer,"I'm proud of you for reaching out, that takes real courage.",love_support
+thread_007,4,seeker,I'm terrified that things are going to get worse and I can't stop the thoughts.,fear_anxiety
+thread_007,5,seeker,"We're all here for you, please keep talking to us.",love_support
+thread_007,6,peer,Slowly but surely I feel like I'm getting my life back.,hope
+thread_007,7,peer,I really appreciate everyone checking in on me this week.,gratitude
+thread_008,1,seeker,Just the thought of the exam makes my hands shake.,fear_anxiety
+thread_008,2,peer,I'm so nervous about going back to work after being off for so long.,fear_anxiety
+thread_008,3,seeker,"Sending hugs, I hope tonight is a little easier for you.",love_support
+thread_008,4,seeker,"I'm looking forward to therapy this week, I think it'll help.",hope
+thread_008,5,peer,I'm starting to believe I can actually get through this.,hope
+thread_008,6,seeker,"I actually laughed for the first time in weeks today, it felt amazing.",joy
+thread_009,1,seeker,I feel so alone even when I'm surrounded by people.,sadness
+thread_009,2,seeker,"Some days I can't even get out of bed, everything feels heavy.",sadness
+thread_009,3,peer,"Take care of yourself, we care about how you're doing.",love_support
+thread_009,4,peer,Just the thought of the exam makes my hands shake.,fear_anxiety
+thread_009,5,peer,"We're all here for you, please keep talking to us.",love_support
+thread_009,6,peer,I'm hopeful that next month will be better than this one.,hope
+thread_009,7,peer,"Thank you all so much for listening, this community means a lot to me.",gratitude
+thread_010,1,seeker,"It feels like no matter what I do, I keep losing people I care about.",sadness
+thread_010,2,peer,I miss how things used to be before everything fell apart.,sadness
+thread_010,3,seeker,"Sending hugs, I hope tonight is a little easier for you.",love_support
+thread_010,4,seeker,The panic hits out of nowhere and I don't know how to make it stop.,fear_anxiety
+thread_010,5,seeker,"I'm proud of you for reaching out, that takes real courage.",love_support
+thread_010,6,peer,"Small steps, but I really think I'm moving in the right direction.",hope
+thread_010,7,seeker,Thank you for being patient with me while I figure this out.,gratitude
+thread_011,1,seeker,"Just checking in, had a fairly normal day today.",neutral
+thread_011,2,peer,I miss how things used to be before everything fell apart.,sadness
+thread_011,3,peer,The panic hits out of nowhere and I don't know how to make it stop.,fear_anxiety
+thread_011,4,seeker,I know it's hard right now but I believe in you.,love_support
+thread_011,5,seeker,"Small steps, but I really think I'm moving in the right direction.",hope
+thread_011,6,peer,"I got through the whole week without a panic attack, small win but I'm thrilled!",joy
+thread_011,7,seeker,"So thankful for my therapist, she's been amazing through all of this.",gratitude
+thread_012,1,seeker,"I've been feeling really down since the breakup, nothing feels worth doing.",sadness
+thread_012,2,peer,I'm annoyed that my therapist cancelled again with no notice.,anger
+thread_012,3,peer,"I've been feeling really down since the breakup, nothing feels worth doing.",sadness
+thread_012,4,seeker,I know it's hard right now but I believe in you.,love_support
+thread_012,5,peer,I think things might finally be turning around for me.,hope
+thread_012,6,seeker,I'm starting to believe I can actually get through this.,hope
+thread_013,1,seeker,I'm surprised how much just writing this down helped me process it.,surprise
+thread_013,2,seeker,I'm so nervous about going back to work after being off for so long.,fear_anxiety
+thread_013,3,peer,I know it's hard right now but I believe in you.,love_support
+thread_013,4,peer,Slowly but surely I feel like I'm getting my life back.,hope
+thread_013,5,peer,"I'm relieved the results came back clear, I can finally breathe.",joy
+thread_013,6,peer,Thank you for being patient with me while I figure this out.,gratitude
+thread_014,1,seeker,I'm terrified that things are going to get worse and I can't stop the thoughts.,fear_anxiety
+thread_014,2,seeker,Just the thought of the exam makes my hands shake.,fear_anxiety
+thread_014,3,seeker,"You matter, and I'm really glad you posted this today.",love_support
+thread_014,4,peer,I have a good feeling about starting the new treatment plan.,hope
+thread_014,5,peer,"I'm looking forward to therapy this week, I think it'll help.",hope
+thread_014,6,peer,Went for a walk in the sun and it honestly lifted my whole mood.,joy
+thread_015,1,seeker,Honestly I just feel numb and tired all the time now.,sadness
+thread_015,2,seeker,I snapped at my roommate again and I hate that I lose my temper like this.,anger
+thread_015,3,seeker,I miss how things used to be before everything fell apart.,sadness
+thread_015,4,peer,"Sending you so much strength, you are not alone in this.",love_support
+thread_015,5,seeker,"I'm looking forward to therapy this week, I think it'll help.",hope
+thread_015,6,peer,"I'm looking forward to therapy this week, I think it'll help.",hope
+thread_016,1,seeker,Does anyone know a good book on coping strategies?,neutral
+thread_016,2,seeker,I keep replaying the loss in my head and it just hurts.,sadness
+thread_016,3,peer,"What if I mess this up like last time, I can't stop worrying.",fear_anxiety
+thread_016,4,peer,"You've supported so many of us here, let us support you now.",love_support
+thread_016,5,peer,"Maybe it won't always feel this heavy, I want to believe that.",hope
+thread_016,6,seeker,Went for a walk in the sun and it honestly lifted my whole mood.,joy
+thread_016,7,peer,"I'm grateful this forum exists, I don't know where I'd be without it.",gratitude
+thread_017,1,seeker,It makes me furious when people dismiss what I'm going through.,anger
+thread_017,2,seeker,"I cried again last night, I just feel so empty lately.",sadness
+thread_017,3,seeker,"Take care of yourself, we care about how you're doing.",love_support
+thread_017,4,seeker,"Sending hugs, I hope tonight is a little easier for you.",love_support
+thread_017,5,peer,I'm hopeful that next month will be better than this one.,hope
+thread_017,6,peer,"Thank you all so much for listening, this community means a lot to me.",gratitude
+thread_018,1,seeker,I'm annoyed that my therapist cancelled again with no notice.,anger
+thread_018,2,peer,"It feels like no matter what I do, I keep losing people I care about.",sadness
+thread_018,3,seeker,"Sending you so much strength, you are not alone in this.",love_support
+thread_018,4,peer,"Sending hugs, I hope tonight is a little easier for you.",love_support
+thread_018,5,peer,Slowly but surely I feel like I'm getting my life back.,hope
+thread_018,6,peer,"I'm grateful this forum exists, I don't know where I'd be without it.",gratitude
+thread_019,1,seeker,"Not gonna lie, that comment came out of nowhere.",surprise
+thread_019,2,seeker,My heart is racing just thinking about the appointment tomorrow.,fear_anxiety
+thread_019,3,peer,"You matter, and I'm really glad you posted this today.",love_support
+thread_019,4,peer,"I'm looking forward to therapy this week, I think it'll help.",hope
+thread_019,5,peer,"I actually laughed for the first time in weeks today, it felt amazing.",joy
+thread_019,6,peer,Thank you for being patient with me while I figure this out.,gratitude
+thread_020,1,seeker,I feel so wronged by how that conversation went.,anger
+thread_020,2,peer,"I cried again last night, I just feel so empty lately.",sadness
+thread_020,3,peer,I know it's hard right now but I believe in you.,love_support
+thread_020,4,seeker,"Take care of yourself, we care about how you're doing.",love_support
+thread_020,5,seeker,I'm starting to believe I can actually get through this.,hope
+thread_020,6,peer,"I'm grateful this forum exists, I don't know where I'd be without it.",gratitude
+thread_021,1,seeker,"Went to my appointment, nothing major to report.",neutral
+thread_021,2,peer,"It feels like no matter what I do, I keep losing people I care about.",sadness
+thread_021,3,seeker,Just the thought of the exam makes my hands shake.,fear_anxiety
+thread_021,4,peer,"Take care of yourself, we care about how you're doing.",love_support
+thread_021,5,seeker,I'm hopeful that next month will be better than this one.,hope
+thread_021,6,peer,We celebrated my sobriety milestone and I felt so light and happy.,joy
+thread_021,7,seeker,Thank you for being patient with me while I figure this out.,gratitude
+thread_022,1,seeker,"Not gonna lie, that comment came out of nowhere.",surprise
+thread_022,2,peer,I'm terrified that things are going to get worse and I can't stop the thoughts.,fear_anxiety
+thread_022,3,peer,I know it's hard right now but I believe in you.,love_support
+thread_022,4,peer,I'm starting to believe I can actually get through this.,hope
+thread_022,5,peer,"Today was genuinely a good day, I feel like myself again.",joy
+thread_022,6,peer,"I'm grateful this forum exists, I don't know where I'd be without it.",gratitude
+thread_023,1,seeker,"Didn't see that reply coming, it really caught me off guard.",surprise
+thread_023,2,peer,I'm so nervous about going back to work after being off for so long.,fear_anxiety
+thread_023,3,peer,"I'm proud of you for reaching out, that takes real courage.",love_support
+thread_023,4,seeker,Slowly but surely I feel like I'm getting my life back.,hope
+thread_023,5,seeker,"I'm relieved the results came back clear, I can finally breathe.",joy
+thread_023,6,peer,"So thankful for my therapist, she's been amazing through all of this.",gratitude
+thread_024,1,seeker,"Some days I can't even get out of bed, everything feels heavy.",sadness
+thread_024,2,seeker,It makes me furious when people dismiss what I'm going through.,anger
+thread_024,3,peer,I keep replaying the loss in my head and it just hurts.,sadness
+thread_024,4,peer,"You've supported so many of us here, let us support you now.",love_support
+thread_024,5,peer,"Small steps, but I really think I'm moving in the right direction.",hope
+thread_024,6,seeker,I'm starting to believe I can actually get through this.,hope
